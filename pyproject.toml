@@ -1,0 +1,17 @@
+[project]
+name = "warehouse-management-system"
+version = "0.1.0"
+description = "A simple warehouse inventory management CLI tool"
+requires-python = ">=3.11"
+dependencies = [
+    "filelock==3.19.1",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==8.4.2",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_test.py"]
