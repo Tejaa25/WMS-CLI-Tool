@@ -2,7 +2,7 @@ import tempfile
 import pytest
 from pathlib import Path
 
-from warehouse.warehouse import Warehouse
+from warehouse.warehouse_core import Warehouse
 
 @pytest.fixture
 def state_file():

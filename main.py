@@ -3,10 +3,10 @@ import argparse
 import re
 
 from warehouse.validations import LocationError, InventoryError, WarehouseError
-from warehouse.warehouse import Warehouse
+from warehouse.warehouse_core import Warehouse
 
 ID_RE = re.compile(r"^[A-Za-z0-9]+$")
-STATE_FILE = "./data/warehouse_state.json"
+STATE_FILE = "./warehouse/data/warehouse_state.json"
 
 
 def parse_args():

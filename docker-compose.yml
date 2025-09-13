@@ -8,4 +8,4 @@ services:
     tty: true
     environment:
       - .env
-    entrypoint: ["python", "/warehouse/main.py", "--state-file", "${STATE_FILE_PATH:-/warehouse/data/warehouse_state.json}"]
+    entrypoint: ["python", "main.py", "--state-file", "${STATE_FILE_PATH:-/warehouse/data/warehouse_state.json}"]

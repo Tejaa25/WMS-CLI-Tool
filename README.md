@@ -98,7 +98,7 @@ EXPORT CSV <PATH>
 
 ```bash
 
-PYTHONPATH=. pytest -v
+pytest -v
 ```
 
 ---
