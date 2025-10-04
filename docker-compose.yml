@@ -9,3 +9,11 @@ services:
     environment:
       - .env
     entrypoint: ["python", "main.py", "--state-file", "${STATE_FILE_PATH:-/warehouse/data/warehouse_state.json}"]
+
+  pytest:
+    build: .
+    volumes:
+      - ./warehouse/data:/warehouse/data
+    stdin_open: true
+    tty: true
+    command: ["pytest", "-v"]

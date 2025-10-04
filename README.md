@@ -37,8 +37,6 @@ This is designed as a **command-line tool** (reads from `stdin`, writes to `stdo
 - **File concurrency** → Used [`filelock`](https://pypi.org/project/filelock/) to safely handle multiple processes accessing the state file.  
 
 - **Configurable state file** → Instead of hardcoding, I allowed configuration via a `.env` file (`STATE_FILE_PATH=/warehouse/data/myfile.json`).  
-  - Why? In production setups, different environments (dev/staging/prod) may use different persistence files or mounted volumes.  
-  - Keeps it flexible and avoids accidental state sharing.  
 
 - **CLI parsing** → Implemented with `argparse` for clarity and future extensibility.  
 
@@ -69,6 +67,7 @@ STATE_FILE_PATH=/warehouse/data/custom.json
 
 docker-compose build
 docker-compose run warehouse
+docker-compose run pytest
 ```
 
 The state file is volume-mounted into `./warehouse/data` for persistence.  
